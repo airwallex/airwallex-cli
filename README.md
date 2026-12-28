@@ -1,6 +1,6 @@
 # Airwallex CLI
 
-![Version](https://img.shields.io/badge/version-0.5.3-orange)
+![Version](https://img.shields.io/badge/version-0.5.4-orange)
 
 The Airwallex CLI helps you manage your Airwallex account right from the terminal.
 
